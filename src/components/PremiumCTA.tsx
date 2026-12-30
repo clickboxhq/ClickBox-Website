@@ -1,13 +1,11 @@
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, ShieldCheck, Radar, Siren, Search } from "lucide-react";
+import { useReducedMotion } from "@/hooks/use-reduced-motion";
 
-// Sourced to match the brief: colleagues in conversation at a table, warm
-// natural light, modern office — swap this URL for an exact in-house photo
-// whenever one is available.
-const ctaPhoto = {
-  url: "/cta/cta-meeting.jpg",
-  alt: "",
-};
+// Decorative background photos. The hero fades through them in order and repeats.
+const heroPhotos = ["/cta/cta-meeting.jpg", "/cta/cta-soc.jpg"];
+const SLIDE_MS = 6000;
 
 const trustMarkers = [
   { icon: Radar, label: "24/7 Threat Monitoring" },
@@ -20,6 +18,19 @@ type Props = {
 };
 
 const PremiumCTA = ({ asHero = false }: Props) => {
+  const reducedMotion = useReducedMotion();
+  const [slide, setSlide] = useState(0);
+
+  // Visitors who ask their device for less motion keep the first photo.
+  useEffect(() => {
+    if (reducedMotion) {
+      setSlide(0);
+      return;
+    }
+    const timer = setInterval(() => setSlide((i) => (i + 1) % heroPhotos.length), SLIDE_MS);
+    return () => clearInterval(timer);
+  }, [reducedMotion]);
+
   return (
     <section
       className={`relative w-full overflow-hidden bg-black ${
@@ -28,16 +39,21 @@ const PremiumCTA = ({ asHero = false }: Props) => {
     >
       {/* Photo background — full-bleed */}
       <div className="absolute inset-0">
-        <img
-          src={ctaPhoto.url}
-          alt={ctaPhoto.alt}
-          role="presentation"
-          loading="eager"
-          // @ts-expect-error -- fetchpriority isn't in this React version's JSX typings yet
-          fetchpriority="high"
-          decoding="async"
-          className="absolute inset-0 h-full w-full object-cover object-center"
-        />
+        {heroPhotos.map((src, i) => (
+          <img
+            key={src}
+            src={src}
+            alt=""
+            role="presentation"
+            loading="eager"
+            // @ts-expect-error -- fetchpriority isn't in this React version's JSX typings yet
+            fetchpriority={i === 0 ? "high" : "low"}
+            decoding="async"
+            className={`absolute inset-0 h-full w-full object-cover object-center transition-opacity duration-1000 ease-in-out ${
+              i === slide ? "opacity-100" : "opacity-0"
+            }`}
+          />
+        ))}
       </div>
 
       {/* Black brand wash — keeps the photo on-brand and legible */}
