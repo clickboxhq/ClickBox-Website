@@ -4,7 +4,7 @@ import { ArrowRight, ShieldCheck, Radar, Siren, Search } from "lucide-react";
 import { useReducedMotion } from "@/hooks/use-reduced-motion";
 
 // Decorative background photos. The hero fades through them in order and repeats.
-const heroPhotos = ["/cta/cta-meeting.jpg", "/cta/cta-soc.jpg", "/cta/cta-control-room.jpg"];
+const heroPhotos = ["/cta/cta-meeting.jpg", "/cta/cta-soc.jpg", "/cta/cta-boardroom.jpg"];
 const SLIDE_MS = 6000;
 
 const trustMarkers = [
