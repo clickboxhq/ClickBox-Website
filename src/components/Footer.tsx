@@ -19,7 +19,7 @@ const Footer = () => (
           <div className="flex flex-col gap-2">
             <Link to="/" className="text-sm text-muted-foreground hover:text-primary transition-colors">Home</Link>
             <Link to="/#services" className="text-sm text-muted-foreground hover:text-primary transition-colors">Services</Link>
-            <Link to="/#training" className="text-sm text-muted-foreground hover:text-primary transition-colors">Training</Link>
+            <Link to="/academy" className="text-sm text-muted-foreground hover:text-primary transition-colors">ClickBox Academy</Link>
             <Link to="/about" className="text-sm text-muted-foreground hover:text-primary transition-colors">About</Link>
             <Link to="/solutions/threatlens" className="text-sm text-muted-foreground hover:text-primary transition-colors">ThreatLens</Link>
             <Link to="/internship" className="text-sm text-muted-foreground hover:text-primary transition-colors">Internship</Link>

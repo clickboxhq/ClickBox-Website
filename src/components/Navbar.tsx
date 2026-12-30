@@ -9,7 +9,7 @@ import logo from "@/assets/clickbox-logo.jpeg";
 const navLinks = [
   { label: "Home", path: "/" },
   { label: "Services", path: "/#services" },
-  { label: "Training", path: "/#training" },
+  { label: "Academy", path: "/academy" },
   { label: "About", path: "/about" },
   { label: "Contact", path: "/contact" },
 ];

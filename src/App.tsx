@@ -14,6 +14,7 @@ const Internship = lazy(() => import("./pages/Internship"));
 const Jobs = lazy(() => import("./pages/Jobs"));
 const ThreatLens = lazy(() => import("./pages/solutions/ThreatLens"));
 const Assessment = lazy(() => import("./pages/Assessment"));
+const Academy = lazy(() => import("./pages/Academy"));
 const About = lazy(() => import("./pages/About"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 
@@ -49,6 +50,7 @@ const App = () => (
         <Suspense fallback={<PageFallback />}>
           <Routes>
             <Route path="/" element={<Index />} />
+            <Route path="/academy" element={<Academy />} />
             <Route path="/about" element={<About />} />
             <Route path="/internship" element={<Internship />} />
             <Route path="/careers/jobs" element={<Jobs />} />

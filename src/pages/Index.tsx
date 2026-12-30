@@ -17,7 +17,7 @@ import Footer from "@/components/Footer";
 import ServicesAccordion from "@/components/ServicesAccordion";
 import CertificationsMarquee from "@/components/CertificationsMarquee";
 import PremiumCTA from "@/components/PremiumCTA";
-import TrainingSection from "@/components/TrainingSection";
+import AcademyBanner from "@/components/AcademyBanner";
 import ServicesFaq from "@/components/ServicesFaq";
 import ScrollReveal from "@/components/scroll/ScrollReveal";
 import CountUpStat from "@/components/scroll/CountUpStat";
@@ -275,7 +275,7 @@ const Index = () => {
         </div>
       </section>
 
-      <TrainingSection />
+      <AcademyBanner />
 
       <ServicesFaq />
 

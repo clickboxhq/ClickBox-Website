@@ -39,6 +39,14 @@ export const staticRoutes: RouteMeta[] = [
     priority: 1.0,
   },
   {
+    path: "/academy",
+    title: "ClickBox Academy | Cybersecurity & SOC Training in Nigeria",
+    description:
+      "Build practical cybersecurity and SOC skills with ClickBox Academy. Instructor-led, hands-on training for individuals. Register online.",
+    index: true,
+    priority: 0.9,
+  },
+  {
     path: "/about",
     title: "About ClickBox | Cybersecurity Consulting Company",
     description:
