@@ -30,7 +30,7 @@ const careersItems = [
 const SPRING = { stiffness: 180, damping: 22, mass: 0.95 };
 
 const isActivePath = (linkPath: string, pathname: string, hash: string): boolean => {
-  if (linkPath === "/") return pathname === "/" && !navLinks.some((l) => l.path === `/${hash}`);
+  if (linkPath === "/") return pathname === "/" && !(hash && navLinks.some((l) => l.path === `/${hash}`));
   if (linkPath.startsWith("/#")) return pathname === "/" && hash === linkPath.slice(1);
   return pathname === linkPath || pathname.startsWith(linkPath + "/");
 };
