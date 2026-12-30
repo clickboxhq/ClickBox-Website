@@ -47,14 +47,6 @@ export const staticRoutes: RouteMeta[] = [
     priority: 0.7,
   },
   {
-    path: "/resources",
-    title: "Cybersecurity Insights & Resources | ClickBox",
-    description:
-      "Practical perspectives from the ClickBox team on threat intelligence, compliance guidance, and operating secure modern organizations.",
-    index: true,
-    priority: 0.7,
-  },
-  {
     path: "/careers/jobs",
     title: "Careers at ClickBox | Cybersecurity Jobs",
     description:
@@ -99,13 +91,13 @@ export const staticRoutes: RouteMeta[] = [
     // false below filters it out), but still a known route so middleware
     // returns 200/noindex here rather than treating it as not-found.
     path: "/assessment",
-    title: "Cybersecurity Assessment | ClickBox",
-    description: "A short assessment tool used during ClickBox engagements.",
+    title: "Internship Applicant Assessment | ClickBox",
+    description: "Applicant assessment for the ClickBox Cybersecurity Internship. Currently closed.",
     index: false,
   },
   // /product, /solutions are redirect targets (HTTP 308 in vercel.json and
   // middleware.ts), not separate pages, so they have no entry here.
-  // /resources/:slug is dynamic — see src/seo/blogSeo.ts.
+  // /resources and /resources/* are retired and redirect to the homepage.
 ];
 
 export function getStaticRouteMeta(pathname: string): RouteMeta | undefined {

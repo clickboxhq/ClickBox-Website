@@ -10,6 +10,7 @@ import {
   Activity,
   Plus,
   Wrench,
+  Siren,
   type LucideIcon,
 } from "lucide-react";
 
@@ -29,6 +30,16 @@ const services: Service[] = [
       "Round-the-clock alert triage and threat detection",
       "Incident response support with documented playbooks",
       "Continuous visibility into your security posture",
+    ],
+  },
+  {
+    icon: Siren,
+    title: "Incident Response",
+    summary: "Contain, investigate, and recover from security incidents.",
+    details: [
+      "Rapid triage and containment to limit business impact",
+      "Investigation to establish root cause, scope, and affected systems",
+      "Recovery support, post-incident reporting, and response plan development",
     ],
   },
   {

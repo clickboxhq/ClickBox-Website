@@ -9,6 +9,7 @@ import logo from "@/assets/clickbox-logo.jpeg";
 const navLinks = [
   { label: "Home", path: "/" },
   { label: "Services", path: "/#services" },
+  { label: "Training", path: "/#training" },
   { label: "About", path: "/about" },
   { label: "Contact", path: "/contact" },
 ];
@@ -24,13 +25,6 @@ const solutionsItems = [
 const careersItems = [
   { label: "Internship", path: "/internship" },
   { label: "Jobs", path: "/careers/jobs" },
-];
-
-const resourcesItems = [
-  { label: "Blog", path: "/resources?group=Blog" },
-  { label: "Insights", path: "/resources?group=Insights" },
-  { label: "Threat Intelligence", path: "/resources?group=Threat Intelligence" },
-  { label: "Updates", path: "/resources?group=Updates" },
 ];
 
 const SPRING = { stiffness: 180, damping: 22, mass: 0.95 };
@@ -296,7 +290,7 @@ const Navbar = () => {
         {/* Desktop/tablet — centered nav group (fixed relative spacing) */}
         <div className="hidden min-w-0 flex-1 items-center justify-center md:flex">
           <div className="flex items-center gap-7" role="list">
-            {navLinks.slice(0, 3).map((link) => (
+            {navLinks.slice(0, 4).map((link) => (
               <NavLink
                 key={link.label}
                 link={link}
@@ -310,13 +304,7 @@ const Navbar = () => {
               onNavigate={() => handleNavClick("/solutions/threatlens")}
               isActive={location.pathname.startsWith("/solutions")}
             />
-            <NavDropdown
-              label="Resources"
-              items={resourcesItems}
-              onNavigate={() => handleNavClick("/resources")}
-              isActive={location.pathname.startsWith("/resources")}
-            />
-            {navLinks.slice(3).map((link) => (
+            {navLinks.slice(4).map((link) => (
               <NavLink
                 key={link.label}
                 link={link}
@@ -392,7 +380,7 @@ const Navbar = () => {
               aria-label="Mobile navigation"
             >
               <div className="space-y-1 p-3" role="list">
-                {navLinks.slice(0, 3).map((link) => (
+                {navLinks.slice(0, 4).map((link) => (
                   <NavLink
                     key={link.label}
                     link={link}
@@ -408,14 +396,7 @@ const Navbar = () => {
                   mobile
                   isActive={location.pathname.startsWith("/solutions")}
                 />
-                <NavDropdown
-                  label="Resources"
-                  items={resourcesItems}
-                  onNavigate={() => setMobileOpen(false)}
-                  mobile
-                  isActive={location.pathname.startsWith("/resources")}
-                />
-                {navLinks.slice(3).map((link) => (
+                {navLinks.slice(4).map((link) => (
                   <NavLink
                     key={link.label}
                     link={link}

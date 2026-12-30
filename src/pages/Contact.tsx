@@ -46,7 +46,7 @@ const Contact = () => {
                   <MapPin className="mt-1 h-5 w-5 text-[#FFFFFF]" strokeWidth={1.5} />
                   <div>
                     <p className="text-sm font-semibold text-foreground">Location</p>
-                    <p className="text-sm text-muted-foreground">Global</p>
+                    <p className="text-sm text-muted-foreground">Lagos, Nigeria</p>
                   </div>
                 </div>
               </div>

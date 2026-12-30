@@ -17,6 +17,7 @@ import Footer from "@/components/Footer";
 import ServicesAccordion from "@/components/ServicesAccordion";
 import CertificationsMarquee from "@/components/CertificationsMarquee";
 import PremiumCTA from "@/components/PremiumCTA";
+import TrainingSection from "@/components/TrainingSection";
 import ServicesFaq from "@/components/ServicesFaq";
 import ScrollReveal from "@/components/scroll/ScrollReveal";
 import CountUpStat from "@/components/scroll/CountUpStat";
@@ -214,11 +215,10 @@ const Index = () => {
               Measurable impact across every engagement.
             </h2>
           </ScrollReveal>
-          <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-10 sm:grid-cols-3">
             <CountUpStat value={8} suffix="+" label="Industry certifications" />
             <CountUpStat value={4} label="Core engagement phases" />
             <CountUpStat value={24} suffix="/7" label="SOC monitoring coverage" />
-            <CountUpStat value={100} suffix="%" label="Business-aligned delivery" />
           </div>
         </div>
       </section>
@@ -274,6 +274,8 @@ const Index = () => {
           </div>
         </div>
       </section>
+
+      <TrainingSection />
 
       <ServicesFaq />
 

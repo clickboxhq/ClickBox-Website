@@ -13,7 +13,7 @@ const faqs = [
   },
   {
     q: "Do you offer compliance support?",
-    a: "We support ISO/IEC 27001, SOC 2, GDPR, PCI DSS, and other global frameworks — covering readiness, implementation, evidence collection, and audit support.",
+    a: "We support the Nigeria Data Protection Act (NDPA), ISO/IEC 27001, SOC 2, GDPR, PCI DSS, and other global frameworks — covering readiness, implementation, evidence collection, and audit support.",
   },
   {
     q: "Can ClickBox help improve our security posture?",

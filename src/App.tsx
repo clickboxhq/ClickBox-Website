@@ -10,8 +10,6 @@ import Index from "./pages/Index";
 
 const Contact = lazy(() => import("./pages/Contact"));
 const Privacy = lazy(() => import("./pages/Privacy"));
-const Resources = lazy(() => import("./pages/Resources"));
-const BlogPostPage = lazy(() => import("./pages/BlogPostPage"));
 const Internship = lazy(() => import("./pages/Internship"));
 const Jobs = lazy(() => import("./pages/Jobs"));
 const ThreatLens = lazy(() => import("./pages/solutions/ThreatLens"));
@@ -51,8 +49,6 @@ const App = () => (
         <Suspense fallback={<PageFallback />}>
           <Routes>
             <Route path="/" element={<Index />} />
-            <Route path="/resources" element={<Resources />} />
-            <Route path="/resources/:slug" element={<BlogPostPage />} />
             <Route path="/about" element={<About />} />
             <Route path="/internship" element={<Internship />} />
             <Route path="/careers/jobs" element={<Jobs />} />
@@ -60,6 +56,8 @@ const App = () => (
             {/* Legacy path — kept so existing inbound links keep working */}
             <Route path="/product" element={<Navigate to="/solutions/threatlens" replace />} />
             <Route path="/solutions" element={<Navigate to="/solutions/threatlens" replace />} />
+            {/* Resources section retired — send old links home */}
+            <Route path="/resources/*" element={<Navigate to="/" replace />} />
             <Route path="/assessment" element={<Assessment />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/privacy" element={<Privacy />} />

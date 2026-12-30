@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ShieldCheck, Lightbulb, Award, HeartHandshake } from "lucide-react";
+import { ShieldCheck, Clock, Lightbulb, Award, HeartHandshake } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import CertificationsMarquee from "@/components/CertificationsMarquee";
@@ -15,9 +15,9 @@ const values = [
     desc: "We act with honesty, transparency, and accountability in every engagement.",
   },
   {
-    icon: Lightbulb,
-    title: "Innovation",
-    desc: "We bring forward-thinking approaches and modern tooling to solve evolving security challenges.",
+    icon: Clock,
+    title: "Reliability",
+    desc: "We do what we say we will do, and we are there when our clients need us.",
   },
   {
     icon: Award,
@@ -25,9 +25,14 @@ const values = [
     desc: "We hold ourselves to the highest standards across delivery, quality, and outcomes.",
   },
   {
+    icon: Lightbulb,
+    title: "Innovation",
+    desc: "We bring forward-thinking approaches and modern tooling to solve evolving security challenges.",
+  },
+  {
     icon: HeartHandshake,
-    title: "Client Focus",
-    desc: "We build long-term partnerships rooted in trust, responsiveness, and measurable value.",
+    title: "Customer Trust",
+    desc: "We protect the confidence our clients place in us and build long-term partnerships on it.",
   },
 ];
 
@@ -35,7 +40,7 @@ const stats = [
   { value: "Enterprise", label: "Grade Security" },
   { value: "ISO 27001", label: "Aligned" },
   { value: "Global", label: "Compliance" },
-  { value: "AI-Powered", label: "Platform" },
+  { value: "AI-Powered", label: "Products" },
 ];
 
 const About = () => {
@@ -84,6 +89,9 @@ const About = () => {
               Whether you are scaling rapidly, modernizing infrastructure, or strengthening your
               security operations, ClickBox is built to be a long-term partner.
             </p>
+            <p>
+              Alongside our security services, we build AI-powered products.
+            </p>
           </div>
           <div className="grid grid-cols-2 gap-4">
             {stats.map((s) => (
@@ -92,6 +100,28 @@ const About = () => {
                 <p className="mt-1 text-xs text-muted-foreground">{s.label}</p>
               </div>
             ))}
+          </div>
+        </motion.div>
+
+        <motion.div
+          className="mt-16 grid gap-6 md:grid-cols-2"
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+        >
+          <div className="glass-card p-8">
+            <h2 className="section-label mb-3">Our Mission</h2>
+            <p className="font-heading text-xl font-semibold leading-snug text-foreground">
+              To make enterprise-grade cybersecurity accessible and affordable to businesses across
+              Africa.
+            </p>
+          </div>
+          <div className="glass-card p-8">
+            <h2 className="section-label mb-3">Our Vision</h2>
+            <p className="font-heading text-xl font-semibold leading-snug text-foreground">
+              To become a trusted cybersecurity partner for growing businesses across Africa.
+            </p>
           </div>
         </motion.div>
       </div>
@@ -110,7 +140,7 @@ const About = () => {
             The principles that shape how we work, who we hire, and how we partner with our clients.
           </p>
         </div>
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
           {values.map((v, i) => (
             <motion.div
               key={v.title}

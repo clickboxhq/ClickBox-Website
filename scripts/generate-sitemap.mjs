@@ -1,5 +1,5 @@
 // Generates public/sitemap.xml from the same route registry the app and the
-// edge middleware use (src/seo/routes.ts, src/seo/blogSeo.ts), so the
+// edge middleware use (src/seo/routes.ts), so the
 // sitemap can never drift from the app's actual public routes.
 //
 // Runs as an npm "prebuild" step (see package.json) — plain Node can't

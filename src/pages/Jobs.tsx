@@ -45,11 +45,11 @@ const Jobs = () => {
           </h2>
           <p className="max-w-md text-sm leading-relaxed text-muted-foreground">
             We're building ClickBox's next chapter. Full-time and experienced-hire roles will be
-            listed here as they open. In the meantime, our{" "}
+            listed here as they open. Our{" "}
             <Link to="/internship" className="text-[#FFFFFF] underline-offset-4 hover:underline">
-              Internship program
+              internship program
             </Link>{" "}
-            is open for applications.
+            is currently closed, and the next cohort opens in 2027.
           </p>
         </motion.div>
       </div>

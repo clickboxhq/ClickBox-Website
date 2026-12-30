@@ -1,5 +1,4 @@
 import { getStaticRouteMeta, SITE_URL, absoluteOgImage, DEFAULT_OG_IMAGE_ALT, type RouteMeta } from "./src/seo/routes.js";
-import { getBlogRouteMeta } from "./src/seo/blogSeo.js";
 
 /**
  * Edge-time <head> rewrite for the SPA's single index.html.
@@ -22,21 +21,6 @@ const escapeHtml = (s: string) =>
 function resolveMeta(pathname: string): { meta: RouteMeta; found: boolean } {
   const staticMatch = getStaticRouteMeta(pathname);
   if (staticMatch) return { meta: staticMatch, found: true };
-
-  const blogMatch = pathname.match(/^\/resources\/([^/]+)\/?$/);
-  if (blogMatch) {
-    const post = getBlogRouteMeta(decodeURIComponent(blogMatch[1]));
-    if (post) return { meta: post, found: true };
-    return {
-      meta: {
-        path: pathname,
-        title: "Article Not Found | ClickBox",
-        description: "The article you're looking for doesn't exist.",
-        index: false,
-      },
-      found: false,
-    };
-  }
 
   return {
     meta: {
@@ -86,6 +70,12 @@ export default async function middleware(request: Request): Promise<Response> {
   const redirectTo = LEGACY_REDIRECTS[url.pathname];
   if (redirectTo) {
     return Response.redirect(new URL(redirectTo, url.origin), 308);
+  }
+
+  // Resources section retired. Temporary (307) so browsers don't cache it
+  // forever if the section ever returns.
+  if (/^\/resources(\/|$)/.test(url.pathname)) {
+    return Response.redirect(new URL("/", url.origin), 307);
   }
 
   const { meta, found } = resolveMeta(url.pathname);
