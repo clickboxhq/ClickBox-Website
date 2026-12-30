@@ -38,8 +38,8 @@ const values = [
 
 const stats = [
   { value: "Enterprise", label: "Grade Security" },
-  { value: "ISO 27001", label: "Aligned" },
-  { value: "Global", label: "Compliance" },
+  { value: "24/7", label: "Threat Monitoring" },
+  { value: "Practical", label: "Security Training" },
   { value: "AI-Powered", label: "Products" },
 ];
 
@@ -66,7 +66,7 @@ const About = () => {
           </h1>
           <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
             ClickBox is a cybersecurity company focused on helping organizations strengthen
-            their security posture, protect sensitive data, and stay compliant in an evolving
+            their security posture, protect sensitive data, and respond to threats in an evolving
             digital landscape.
           </p>
         </motion.div>

@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, ShieldCheck, Radar, Lock, Activity } from "lucide-react";
+import { ArrowRight, ShieldCheck, Radar, Siren, Search } from "lucide-react";
 
 // Sourced to match the brief: colleagues in conversation at a table, warm
 // natural light, modern office — swap this URL for an exact in-house photo
@@ -11,8 +11,8 @@ const ctaPhoto = {
 
 const trustMarkers = [
   { icon: Radar, label: "24/7 Threat Monitoring" },
-  { icon: Lock, label: "ISO 27001-Aligned" },
-  { icon: Activity, label: "AI-Powered Detection" },
+  { icon: Siren, label: "Incident Response" },
+  { icon: Search, label: "Penetration Testing" },
 ];
 
 type Props = {
@@ -73,8 +73,8 @@ const PremiumCTA = ({ asHero = false }: Props) => {
           </h1>
 
           <p className="mt-6 max-w-lg text-base leading-relaxed text-[#BDC4C6] md:text-lg">
-            From strategic consulting and 24/7 SOC-as-a-Service to penetration testing, compliance
-            readiness, and AI-powered threat detection — ClickBox delivers the full breadth of
+            From strategic consulting and 24/7 SOC-as-a-Service to incident response,
+            penetration testing, and cybersecurity training — ClickBox delivers the full breadth of
             enterprise security under one roof.
           </p>
 

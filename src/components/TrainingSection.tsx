@@ -1,6 +1,7 @@
-import { CheckCircle2 } from "lucide-react";
+import { ArrowRight, CheckCircle2 } from "lucide-react";
 import ScrollReveal from "@/components/scroll/ScrollReveal";
 import { TallyEmbed } from "@/components/forms/TallyEmbed";
+import trainingPhoto from "@/assets/training-soc.jpg";
 
 /** Tally form: "ClickBox Cybersecurity Training Registration". */
 const TRAINING_FORM_ID = "GeLDVj";
@@ -32,6 +33,42 @@ const TrainingSection = () => (
               </li>
             ))}
           </ul>
+
+          <div className="relative mt-10 overflow-hidden rounded-xl border border-white/15">
+            <img
+              src={trainingPhoto}
+              alt="Security analysts working in a security operations center"
+              width={1200}
+              height={900}
+              loading="lazy"
+              className="absolute inset-0 h-full w-full object-cover"
+            />
+            <div
+              className="absolute inset-0 bg-gradient-to-t from-black via-black/70 to-black/10"
+              aria-hidden
+            />
+            <div className="relative flex min-h-[420px] flex-col justify-end p-6 md:p-8">
+              <p className="text-xs font-semibold uppercase tracking-wider text-white">
+                Cybersecurity &amp; SOC Training
+              </p>
+              <p className="mt-3 flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                <span className="font-heading text-4xl font-bold text-white md:text-5xl">₦350,000</span>
+                <span className="text-lg text-[#BDC4C6]">
+                  <span className="sr-only">Regular price </span>
+                  <s>₦400,000</s>
+                </span>
+              </p>
+              <p className="mt-2 text-sm text-[#BDC4C6]">Pay in two instalments.</p>
+              <a
+                href="#training-form"
+                className="group mt-6 inline-flex w-fit items-center gap-2 rounded-md bg-white px-6 py-3 text-sm font-semibold text-black transition-colors hover:bg-[#E5E5E5]"
+              >
+                Register now
+                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+              </a>
+            </div>
+          </div>
+
           <p className="mt-8 text-sm text-muted-foreground">
             Training for your company instead?{" "}
             <a href="/contact" className="text-foreground underline underline-offset-4 hover:text-primary">
@@ -41,7 +78,7 @@ const TrainingSection = () => (
           </p>
         </ScrollReveal>
 
-        <div className="glass-card p-6 md:p-8">
+        <div id="training-form" className="glass-card scroll-mt-24 p-6 md:p-8">
           <h3 className="mb-6 font-heading text-xl font-semibold text-foreground">
             Register for the training
           </h3>

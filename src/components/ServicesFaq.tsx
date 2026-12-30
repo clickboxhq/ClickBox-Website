@@ -12,10 +12,6 @@ const faqs = [
     a: "Yes. We help startups and growth-stage companies build enterprise-grade security foundations without the cost and overhead of standing up a large internal team.",
   },
   {
-    q: "Do you offer compliance support?",
-    a: "We support the Nigeria Data Protection Act (NDPA), ISO/IEC 27001, SOC 2, GDPR, PCI DSS, and other global frameworks — covering readiness, implementation, evidence collection, and audit support.",
-  },
-  {
     q: "Can ClickBox help improve our security posture?",
     a: "Yes. We start with a discovery assessment to baseline your current posture, then deliver prioritized, business-aligned improvements across risk, controls, monitoring, and response.",
   },

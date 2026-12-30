@@ -2,7 +2,6 @@ import { motion } from "framer-motion";
 import { Briefcase, Bell } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { Link } from "react-router-dom";
 import { useSeo } from "@/hooks/use-seo";
 import { staticRoutes } from "@/seo/routes";
 
@@ -45,11 +44,7 @@ const Jobs = () => {
           </h2>
           <p className="max-w-md text-sm leading-relaxed text-muted-foreground">
             We're building ClickBox's next chapter. Full-time and experienced-hire roles will be
-            listed here as they open. Our{" "}
-            <Link to="/internship" className="text-[#FFFFFF] underline-offset-4 hover:underline">
-              internship program
-            </Link>{" "}
-            is currently closed, and the next cohort opens in 2027.
+            listed here as they open.
           </p>
         </motion.div>
       </div>

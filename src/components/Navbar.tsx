@@ -29,9 +29,9 @@ const careersItems = [
 
 const SPRING = { stiffness: 180, damping: 22, mass: 0.95 };
 
-const isActivePath = (linkPath: string, pathname: string): boolean => {
-  if (linkPath === "/") return pathname === "/";
-  if (linkPath.startsWith("/#")) return pathname === "/";
+const isActivePath = (linkPath: string, pathname: string, hash: string): boolean => {
+  if (linkPath === "/") return pathname === "/" && !navLinks.some((l) => l.path === `/${hash}`);
+  if (linkPath.startsWith("/#")) return pathname === "/" && hash === linkPath.slice(1);
   return pathname === linkPath || pathname.startsWith(linkPath + "/");
 };
 
@@ -46,7 +46,8 @@ const NavLink = ({
   onClick: (path: string) => void;
   mobile?: boolean;
 }) => {
-  const active = isActivePath(link.path, pathname);
+  const { hash } = useLocation();
+  const active = isActivePath(link.path, pathname, hash);
   return (
     <div className="relative" role="listitem">
       <Link

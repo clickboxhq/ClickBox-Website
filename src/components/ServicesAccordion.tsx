@@ -1,9 +1,6 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
-  Shield,
-  UserCheck,
-  FileCheck,
   Search,
   BookOpen,
   Lock,
@@ -48,38 +45,9 @@ const services: Service[] = [
     summary: "Equip your team to recognize and respond to threats effectively.",
     details: [
       "Role-based curricula for executives, engineers, and front-line staff",
-      "Practical labs, phishing simulations, and live tabletop exercises",
+      "Social engineering awareness, including phishing, vishing, and smishing simulations",
+      "Practical labs and live tabletop exercises",
       "Measurable outcomes through assessments and progress tracking",
-    ],
-  },
-  {
-    icon: UserCheck,
-    title: "Social Engineering Awareness",
-    summary: "Detect manipulation tactics and prevent human-layer breaches.",
-    details: [
-      "Targeted phishing, vishing, and smishing simulations",
-      "Behavioural baselines with department-level reporting",
-      "Reinforcement campaigns that reduce click-through over time",
-    ],
-  },
-  {
-    icon: FileCheck,
-    title: "Data Protection & Compliance",
-    summary: "Ensure your organization meets data protection requirements.",
-    details: [
-      "Data classification, mapping, and lifecycle controls",
-      "Privacy impact assessments and policy frameworks",
-      "Continuous alignment with evolving regulatory expectations",
-    ],
-  },
-  {
-    icon: Shield,
-    title: "ISO 27001 Guidance",
-    summary: "Align your ISMS with internationally recognized standards.",
-    details: [
-      "Gap analysis against ISO 27001:2022 controls",
-      "ISMS scoping, risk treatment plans, and Statement of Applicability",
-      "Audit-readiness support and ongoing programme governance",
     ],
   },
   {

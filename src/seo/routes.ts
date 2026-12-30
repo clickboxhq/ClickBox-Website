@@ -34,7 +34,7 @@ export const staticRoutes: RouteMeta[] = [
     path: "/",
     title: "ClickBox | Enterprise Cybersecurity Consulting & SOC as a Service",
     description:
-      "ClickBox delivers enterprise-focused cybersecurity services — SOC as a Service, training, VAPT, ISO 27001 guidance, and data protection — for modern organizations.",
+      "ClickBox delivers enterprise-focused cybersecurity services — SOC as a Service, incident response, penetration testing, security auditing, and training — for modern organizations.",
     index: true,
     priority: 1.0,
   },
@@ -42,7 +42,7 @@ export const staticRoutes: RouteMeta[] = [
     path: "/about",
     title: "About ClickBox | Cybersecurity Consulting Company",
     description:
-      "ClickBox is a cybersecurity company helping organizations strengthen their security posture, protect sensitive data, and stay compliant in an evolving digital landscape.",
+      "ClickBox is a cybersecurity company helping organizations strengthen their security posture, protect sensitive data, and respond to threats in an evolving digital landscape.",
     index: true,
     priority: 0.7,
   },
